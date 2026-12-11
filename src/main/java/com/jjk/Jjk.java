@@ -104,7 +104,7 @@ public class Jjk implements ModInitializer {
         });
 
         // Убийство проклятий восстанавливает энергию
-        ServerEntityCombatEvents.AFTER_KILLED_OTHER.register((world, entity, killed) -> {
+        ServerEntityCombatEvents.AFTER_KILLED_OTHER_ENTITY.register((world, entity, killed) -> {
             if (entity instanceof ServerPlayerEntity sp) {
                 float gain = 0;
                 if (killed instanceof SpecialCurseEntity) gain = 100;
