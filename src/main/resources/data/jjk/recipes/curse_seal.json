@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["OOO", "OEO", "OOO"], "key": {"O": {"item": "jjk:curse_orb"}, "E": {"item": "minecraft:ender_eye"}}, "result": {"item": "jjk:curse_seal"}}

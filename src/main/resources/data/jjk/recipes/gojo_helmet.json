@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "equipment", "pattern": ["XXX", "X X"], "key": {"X": {"item": "minecraft:black_wool"}}, "result": {"item": "jjk:gojo_helmet"}}
